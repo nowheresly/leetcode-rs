@@ -480,6 +480,7 @@ mod s3870_count_commas;
 mod s3871_count_commas;
 mod s3876_uniform_array;
 mod s3882_min_cost;
+mod s3884_first_matching_index;
 mod s3886_sortable_integers;
 mod s3903_first_stable_index;
 mod s3904_first_stable_index;
