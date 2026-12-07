@@ -234,6 +234,7 @@ mod s2061_number_of_clean_rooms;
 mod s2069_robot;
 mod s2075_decode_ciphertext;
 mod s2078_max_distance;
+mod s2086_minimum_buckets;
 mod s2089_target_indices;
 mod s2091_minimum_deletions;
 mod s2092_find_all_people;
