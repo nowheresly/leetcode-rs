@@ -263,6 +263,7 @@ mod s2264_largest_good_integer;
 mod s2265_average_of_subtree;
 mod s2267_has_valid_path;
 mod s2273_remove_anagrams;
+mod s2295_array_change;
 mod s2299_strong_password_checker_ii;
 mod s2300_successful_pairs;
 mod s2327_people_aware_of_secret;
