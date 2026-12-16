@@ -129,6 +129,7 @@ mod s1292_max_side_length;
 mod s1301_paths_with_max_score;
 mod s1304_sum_zero;
 mod s1306_can_reach;
+mod s1310_xor_queries;
 mod s1317_get_no_zero_integers;
 mod s1320_minimum_distance;
 mod s1323_max69_number;
