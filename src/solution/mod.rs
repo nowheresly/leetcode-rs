@@ -486,6 +486,7 @@ mod s3866_first_unique_even;
 mod s3867_gcd_sum;
 mod s3870_count_commas;
 mod s3871_count_commas;
+mod s3872_longest_arithmetic;
 mod s3876_uniform_array;
 mod s3882_min_cost;
 mod s3884_first_matching_index;
