@@ -221,6 +221,7 @@ mod s1929_get_concatenation;
 mod s1930_count_palindromic_subsequence;
 mod s1941_are_occurrences_equal;
 mod s1957_make_fancy_string;
+mod s1961_is_prefix_string;
 mod s1967_num_of_strings;
 mod s1970_latest_day_to_cross;
 mod s1975_max_matrix_sum;
