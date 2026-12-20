@@ -513,3 +513,4 @@ mod s4083_min_deletions;
 mod s4111_count_consistent;
 mod s4125_find_mirror_exception;
 mod s4134_simulate_array;
+mod s4148_calculate_score;
