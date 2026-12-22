@@ -433,6 +433,7 @@ mod s3532_path_existence_queries;
 mod s3539_magical_sum;
 mod s3541_max_freq_sum;
 mod s3542_min_operations;
+mod s3545_min_deletion;
 mod s3546_can_partition_grid;
 mod s3548_can_partition_grid;
 mod s3561_resulting_string;
