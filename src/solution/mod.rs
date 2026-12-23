@@ -264,6 +264,7 @@ mod s2221_triangular_sum;
 mod s2229_is_consecutive;
 mod s2243_digit_sum;
 mod s2257_count_unguarded;
+mod s2262_appeal_sum;
 mod s2264_largest_good_integer;
 mod s2265_average_of_subtree;
 mod s2267_has_valid_path;
