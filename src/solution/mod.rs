@@ -54,6 +54,7 @@ mod s0611_triangle_number;
 mod s0651_max_a;
 mod s0654_construct_maximum_binary_tree;
 mod s0657_judge_circle;
+mod s0672_flip_lights;
 mod s0679_judge_point24;
 mod s0693_has_alternating_bits;
 mod s0696_count_binary_substrings;
