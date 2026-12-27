@@ -290,6 +290,7 @@ mod s2438_product_queries;
 mod s2452_two_edit_words;
 mod s2463_minimum_total_distance;
 mod s2472_max_palindromes;
+mod s2473_min_cost;
 mod s2483_best_closing_time;
 mod s2492_min_score;
 mod s2515_closest_target;
