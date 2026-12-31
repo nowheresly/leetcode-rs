@@ -197,6 +197,7 @@ mod s1722_minimum_hamming_distance;
 mod s1758_min_operations;
 mod s1781_beauty_sum;
 mod s1784_check_ones_segment;
+mod s1791_find_center;
 mod s1792_max_average_ratio;
 mod s1833_max_ice_cream;
 mod s1837_sum_base;
